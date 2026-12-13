@@ -11,7 +11,7 @@
 <br/>
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,python,postgres,git&theme=dark&perline=7" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,python,pytorch,c,postgres,git&theme=dark&perline=9" alt="Tech stack"/>
 </p>
  
 <br/>
