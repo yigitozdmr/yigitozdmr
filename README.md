@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/yigitozdmr/yigitozdmr-assets/7cde36dea8f7bbe760c19f4a518ad9f01f43f444/energy.png" width="72" alt="Logo"/>
 </p>
  
-<h1 align="center">YİĞİT ÖZDEMİR</h1>
+<h1 align="center">Yiğit Özdemir</h1>
  
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2600&pause=1400&color=F5A524&center=true&vCenter=true&width=520&height=44&lines=Full+Stack+%C2%B7+AI;Software+Developer;Always+building." alt="Full Stack · AI | Software Developer"/>
